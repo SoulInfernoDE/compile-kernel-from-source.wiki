@@ -7,7 +7,7 @@ binder: false
 ashmem: true
 binderfs: false
 
-then you need to activate binder in your linux system. (You probably have but it's not visible/running yet)
+then you need to activate binder in your linux system. (You probably have it but it's not visible/running yet)
 
 do a simple:
 
